@@ -4,6 +4,7 @@ import { PgBoss } from "pg-boss";
 import { JOBS, TIME_ZONE } from "./jobs/index";
 import type { JobContext } from "./jobs/index";
 import { createLogger } from "./logger";
+import { createRegistry } from "./providers";
 
 /**
  * Worker Anywhen : ingestion, vérifications live, alertes, précalculs (SPEC.md §5, §8).
@@ -23,7 +24,7 @@ async function main() {
   }
   const log = createLogger(env.LOG_LEVEL);
   const pool = createPool(env.DATABASE_URL, { applicationName: "anywhen-worker" });
-  const ctx: JobContext = { pool, log };
+  const ctx: JobContext = { pool, log, registry: createRegistry({ pool, env, log }) };
 
   const runIndex = process.argv.indexOf("--run");
   if (runIndex !== -1) {
@@ -49,7 +50,12 @@ async function main() {
 
   for (const job of JOBS) {
     // `exclusive` : un seul job en file ou actif à la fois par queue (pas de doublon, §8).
-    await boss.createQueue(job.name, { policy: "exclusive", retryLimit: 2, retryBackoff: true });
+    await boss.createQueue(job.name, {
+      policy: "exclusive",
+      retryLimit: 2,
+      retryBackoff: true,
+      ...(job.expireInSeconds ? { expireInSeconds: job.expireInSeconds } : {}),
+    });
     if (job.cron) await boss.schedule(job.name, job.cron, {}, { tz: TIME_ZONE });
     await boss.work(job.name, async (jobs) => {
       for (const j of jobs) {

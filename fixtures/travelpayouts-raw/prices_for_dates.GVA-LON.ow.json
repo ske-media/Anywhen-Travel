@@ -1,0 +1,9 @@
+{
+  "_meta": { "handWritten": true, "note": "Écrit à la main d'après la doc, prix fictifs. Pas une réponse enregistrée." },
+  "success": true,
+  "data": [
+    { "origin": "GVA", "destination": "LON", "origin_airport": "GVA", "destination_airport": "LGW", "price": 41, "airline": "U2", "flight_number": "8479", "departure_at": "2027-02-09T07:00:00+01:00", "transfers": 0, "return_transfers": 0, "duration": 100, "duration_to": 100, "duration_back": 0, "link": "/search/GVA0902LON1?t=U2_aaa" },
+    { "origin": "GVA", "destination": "LON", "origin_airport": "GVA", "destination_airport": "LHR", "price": 97, "airline": "BA", "flight_number": "731", "departure_at": "2027-02-09T17:45:00+01:00", "transfers": 0, "return_transfers": 0, "duration": 105, "link": "/search/GVA0902LON1?t=BA_bbb" }
+  ],
+  "currency": "eur"
+}

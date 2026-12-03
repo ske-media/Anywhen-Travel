@@ -82,10 +82,34 @@ L'envoi d'e-mails intégré à Supabase est limité à quelques messages par heu
 
 ## 2. Travelpayouts (phase 1) : prix en cache, gratuit
 
+Travelpayouts fournit les prix en cache d'Aviasales (API de données) et les liens d'affiliation. C'est gratuit.
+
+### 2.1 Créer le compte et rejoindre Aviasales
+
 1. Crée un compte sur https://www.travelpayouts.com.
-2. Ajoute ton projet (le site Anywhen) et rejoins le programme **Aviasales**.
-3. Dans ton profil, ouvre la page **API token** : copie le jeton → `TRAVELPAYOUTS_TOKEN`.
-4. Ton identifiant partenaire (**marker**) est affiché dans le tableau de bord → `TRAVELPAYOUTS_MARKER`. C'est lui qui t'attribue les commissions.
+2. Ajoute ton projet : le site Anywhen, avec son adresse (https://anywhen-travel.vercel.app pour l'instant).
+3. Dans la liste des programmes, ouvre **Aviasales** et rejoins-le. Sans ce programme, l'API de données ne répond pas.
+
+### 2.2 Récupérer le jeton et le marqueur
+
+1. Clique sur ton profil en haut à droite, puis ouvre la page **API token** (https://www.travelpayouts.com/profile/api-token au moment où ce guide est écrit ; cherche « API token » dans le profil si le menu a bougé).
+2. Copie le jeton → `TRAVELPAYOUTS_TOKEN`. C'est un secret : il va dans `.env`, dans les variables du worker, jamais dans le dépôt ni dans une discussion.
+3. Sur la même page (ou dans le tableau de bord), relève ton identifiant partenaire, le **marker** (un nombre) → `TRAVELPAYOUTS_MARKER`. C'est lui qui t'attribue les commissions. Il n'est pas secret : il apparaît dans les liens.
+
+### 2.3 Ce que ça change dans Anywhen
+
+- Sans `TRAVELPAYOUTS_TOKEN`, le worker utilise `MockProvider` et les prix fictifs de `fixtures/`.
+- Avec le jeton, le worker interroge la vraie API (`prices_for_dates` pour l'économie, `get_latest_prices` pour la business). L'API étant gratuite, `ALLOW_LIVE_PROVIDERS` ne la concerne pas.
+- Le worker se limite à 2 requêtes par seconde. Travelpayouts répond `429` au-delà de sa limite par minute et indique le quota restant dans les en-têtes `X-Rate-Limit` et `X-Rate-Limit-Remaining`.
+- Le bouton « Réserver » ouvre une recherche Aviasales qui porte ton marker.
+
+### 2.4 À vérifier au premier branchement
+
+Ces points viennent de la documentation mais n'ont pas pu être testés avec un vrai jeton (détail dans SPEC.md §21) :
+
+1. Lance `pnpm --filter @anywhen/worker start --run ingest-demand` avec le jeton et regarde les logs : `failed` doit rester à 0.
+2. Vérifie que des prix business arrivent (`cabin = 'business'` dans `fare_quotes`). Sinon, les paramètres de `get_latest_prices` sont à corriger.
+3. Clique un bouton « Réserver », puis vérifie dans les statistiques Travelpayouts que le clic est compté. Sinon, génère les liens avec l'outil de liens de Travelpayouts.
 
 À savoir : la recherche de vols en direct d'Aviasales est réservée aux projets d'au moins 50 000 utilisateurs actifs par mois. Anywhen n'utilise que l'API de données en cache.
 

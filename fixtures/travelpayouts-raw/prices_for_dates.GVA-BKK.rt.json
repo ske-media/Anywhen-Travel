@@ -1,0 +1,11 @@
+{
+  "_meta": { "handWritten": true, "note": "Écrit à la main d'après la doc, prix fictifs. Pas une réponse enregistrée." },
+  "success": true,
+  "data": [
+    { "origin": "GVA", "destination": "BKK", "origin_airport": "GVA", "destination_airport": "BKK", "price": 612, "airline": "QR", "flight_number": "100", "departure_at": "2027-03-14T15:35:00+01:00", "return_at": "2027-03-28T02:20:00+07:00", "transfers": 1, "return_transfers": 1, "duration": 1830, "duration_to": 905, "duration_back": 925, "link": "/search/GVA1403BKK28031?t=QR17422224001742277300000905DOHBKK_abc&search_date=02122026&expected_price_uuid=11111111-2222-3333-4444-555555555555&expected_price_currency=chf" },
+    { "origin": "GVA", "destination": "BKK", "origin_airport": "GVA", "destination_airport": "BKK", "price": 655.5, "airline": "EK", "flight_number": "84", "departure_at": "2027-03-16T21:05:00+01:00", "return_at": "2027-03-30T09:40:00+07:00", "transfers": 1, "return_transfers": 1, "duration": 1790, "duration_to": 880, "duration_back": 910, "link": "/search/GVA1603BKK30031?t=EK_def" },
+    { "origin": "GVA", "destination": "BKK", "origin_airport": "GVA", "destination_airport": "DMK", "price": 598, "airline": "TG", "flight_number": "971", "departure_at": "2027-03-20T13:30:00+01:00", "return_at": "2027-04-03T00:45:00+07:00", "transfers": 0, "return_transfers": 0, "duration": 1340, "duration_to": 660, "duration_back": 680, "link": "/search/GVA2003BKK03041?t=TG_ghi" },
+    { "origin": "GVA", "destination": "BKK", "price": "pas un nombre", "airline": "XX", "departure_at": "2027-03-21T10:00:00+01:00" }
+  ],
+  "currency": "chf"
+}

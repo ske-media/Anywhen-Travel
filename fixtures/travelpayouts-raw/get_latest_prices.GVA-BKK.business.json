@@ -1,0 +1,9 @@
+{
+  "_meta": { "handWritten": true, "note": "Forme héritée de /v2/prices/latest, non vérifiée pour la v3. Prix fictifs." },
+  "success": true,
+  "data": [
+    { "value": 2480, "trip_class": 1, "show_to_affiliates": true, "origin": "GVA", "destination": "BKK", "gate": "Qatar Airways", "depart_date": "2027-03-12", "return_date": "2027-03-26", "number_of_changes": 1, "found_at": "2026-12-02T08:15:42", "duration": 1840, "distance": 9200, "actual": true },
+    { "value": 2710, "trip_class": 1, "show_to_affiliates": true, "origin": "GVA", "destination": "BKK", "gate": "Trip.com", "depart_date": "2027-03-19", "return_date": "2027-04-02", "number_of_changes": 1, "found_at": "2026-12-01T19:02:10", "duration": 1795, "distance": 9200, "actual": true },
+    { "value": 590, "trip_class": 0, "show_to_affiliates": true, "origin": "GVA", "destination": "BKK", "gate": "Kiwi.com", "depart_date": "2027-03-19", "return_date": "2027-04-02", "number_of_changes": 2, "found_at": "2026-12-01T19:02:10", "duration": 2100, "distance": 9200, "actual": true }
+  ]
+}

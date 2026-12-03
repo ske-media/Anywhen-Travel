@@ -1,0 +1,9 @@
+{
+  "_meta": { "handWritten": true, "note": "Forme supposée (objet indexé par date), non vérifiée. Prix fictifs." },
+  "success": true,
+  "data": {
+    "2027-03-14": { "origin": "GVA", "destination": "BKK", "origin_airport": "GVA", "destination_airport": "BKK", "price": 612, "airline": "QR", "flight_number": "100", "departure_at": "2027-03-14T15:35:00+01:00", "return_at": "2027-03-28T02:20:00+07:00", "transfers": 1, "return_transfers": 1, "duration": 1830, "link": "/search/GVA1403BKK28031?t=QR_abc" },
+    "2027-03-15": { "origin": "GVA", "destination": "BKK", "origin_airport": "GVA", "destination_airport": "BKK", "price": 701, "airline": "LX", "flight_number": "180", "departure_at": "2027-03-15T12:55:00+01:00", "return_at": "2027-03-29T13:05:00+07:00", "transfers": 1, "return_transfers": 1, "duration": 1900, "link": "/search/GVA1503BKK29031?t=LX_def" }
+  },
+  "currency": "chf"
+}
