@@ -39,6 +39,7 @@ import {
   Orb,
   PASS_COLORS,
   PillButton,
+  PriceChart,
   ProgressBar,
   TextField,
   TripTimeline,
@@ -69,6 +70,12 @@ const DAYS = [
   { key: "2027-03-16", day: 16, weekday: "mar.", fullLabel: "Mardi 16 mars 2027" },
   { key: "2027-03-17", day: 17, weekday: "mer.", fullLabel: "Mercredi 17 mars 2027", disabled: true },
 ];
+
+const CHART = [612, 688, 705, 640, 598, 731, 790, 655, 498, 572, 634, 702, 760, 690].map((value, i) => ({
+  label: `${8 + i} mars`,
+  value,
+  highlight: i === 8,
+}));
 
 const PASSES = [
   { from: { iata: "MXP", city: "Milan" }, to: { iata: "BKK", city: "Bangkok" }, duration: "13 h 05", date: "14 mars 2027", price: "498 CHF", score: 93, stops: "1 escale" },
@@ -272,6 +279,20 @@ export function Showcase() {
               <div className="mt-8">
                 <Label>DayPicker</Label>
                 <DayPicker label="Jour de départ" days={DAYS} value={day} onChange={setDay} />
+              </div>
+
+              <div className="mt-8">
+                <Label>PriceChart</Label>
+                <div className="rounded-lg bg-bg-elevated p-4">
+                  <PriceChart
+                    ariaLabel="Prix par date de départ, Genève – Bangkok (exemple)"
+                    formatValue={(v) => `${Math.round(v)} CHF`}
+                    points={CHART}
+                    band={{ low: 560, high: 760 }}
+                    median={640}
+                    labels={{ band: "Fourchette habituelle", median: "Médiane", date: "Date", price: "Prix" }}
+                  />
+                </div>
               </div>
 
               <div className="mt-8">

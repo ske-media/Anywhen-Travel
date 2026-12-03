@@ -23,3 +23,5 @@ export { ProgressBar } from "./ProgressBar";
 export { TextField, type TextFieldProps } from "./TextField";
 export { Orb } from "./Orb";
 export { AuthCard, RoundGlassButton } from "./AuthCard";
+export { PriceChart, type PriceChartProps, type PricePoint } from "./PriceChart";
+export { priceChartScale, axisLabelIndexes, type ChartBand, type ChartScale } from "./priceChartScale";
