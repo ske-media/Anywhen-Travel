@@ -6,9 +6,11 @@
 --   select public.demo_generate_fares();          -- (re)génère
 --   delete from fare_quotes where source = 'manual' and source_ref = 'demo';   -- retire tout
 
+-- Volontairement sans `set search_path` : la clause empêcherait l'inlining et rend la génération ~10× plus lente.
+-- La fonction n'appelle que pg_catalog.hashtext et n'est exécutable par aucun rôle client.
 create or replace function public.demo_hash(p_key text, p_mod int)
 returns int language sql immutable parallel safe as $$
-  select ((hashtext(p_key)::bigint & 2147483647) % p_mod)::int
+  select ((pg_catalog.hashtext(p_key)::bigint & 2147483647) % p_mod)::int
 $$;
 
 create or replace function public.demo_generate_fares(p_days int default 150)
