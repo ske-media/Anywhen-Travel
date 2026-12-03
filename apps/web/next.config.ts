@@ -13,7 +13,7 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   agentRules: false,
-  transpilePackages: ["@anywhen/ui", "@anywhen/config", "@anywhen/contracts"],
+  transpilePackages: ["@anywhen/ui", "@anywhen/config", "@anywhen/contracts", "@anywhen/engine", "@anywhen/providers"],
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

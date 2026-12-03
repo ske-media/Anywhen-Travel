@@ -16,6 +16,7 @@
     "photoCredit": "Photos : Unsplash"
   },
   "landing": {
+    "navLabel": "Navigation principale",
     "navHow": "Comment ça marche",
     "navBusiness": "Business",
     "navPricing": "Tarifs",
@@ -23,10 +24,352 @@
     "cta": "Trouver mon vol",
     "title": "Le monde entier, au prix le plus fou.",
     "subtitle": "Dis-nous quand tu peux partir. On teste toutes les dates, tous les aéroports, toutes les escales, et on te montre seulement les vraies affaires.",
-    "status": "En construction : la recherche arrive avec la prochaine étape.",
     "createAccount": "Créer mon compte",
     "scrollDown": "Voir la suite",
-    "affiliate": "Anywhen peut toucher une commission, sans surcoût pour toi."
+    "searchHint": "Où veux-tu aller ? Ou dis-moi juste quand tu es libre…",
+    "searchAction": "Lancer une recherche",
+    "affiliate": "Anywhen peut toucher une commission, sans surcoût pour toi.",
+    "examples": {
+      "eyebrow": "Exemples",
+      "title": "Le genre de trouvailles qu'on cherche pour toi",
+      "note": "Cartes illustratives, pas des offres en cours. Les prix réels s'affichent dans la recherche, avec l'heure à laquelle ils ont été relevés.",
+      "stubScore": "Deal Score",
+      "stubStops": "Escales",
+      "stubCabin": "Cabine",
+      "direct": "Direct",
+      "oneStop": "1 escale",
+      "economy": "Éco",
+      "business": "Business",
+      "totalNote": "coût total réel, par personne",
+      "badgeNearby": "Départ de Milan, train compris",
+      "badgeFlex": "Dates flexibles",
+      "badgeBusiness": "Business accessible",
+      "badgeStopover": "Escale longue de 2 nuits",
+      "badgeBag": "Bagage cabine seul",
+      "badgeExample": "Exemple"
+    },
+    "how": {
+      "eyebrow": "La méthode",
+      "title": "Comment on trouve ces prix",
+      "intro": "Aucune magie : on essaie simplement toutes les combinaisons qu'un voyageur flexible accepterait, et on additionne tout ce que ça coûte vraiment.",
+      "datesTitle": "Dates flexibles",
+      "datesBody": "Donne une fenêtre de départ et une durée de séjour. On compare chaque jour de la fenêtre au lieu d'une seule date.",
+      "airportsTitle": "Aéroports proches",
+      "airportsBody": "Genève, Lyon, Zurich, Bâle, Milan… On ajoute le prix et la durée du train ou du bus pour que la comparaison soit honnête.",
+      "stopoversTitle": "Escales longues",
+      "stopoversBody": "Une ou deux nuits dans une ville d'escale peuvent faire baisser le prix et t'offrir une deuxième destination.",
+      "businessTitle": "Business accessible",
+      "businessBody": "On repère les trajets où la business coûte à peine plus que l'éco, et les itinéraires mixtes : confort sur le long vol seulement."
+    },
+    "trust": {
+      "eyebrow": "Transparence",
+      "title": "Rien de caché",
+      "totalTitle": "Le coût total réel",
+      "totalBody": "Billets, bagages, trajets vers l'aéroport, nuits imposées par une escale : tout est compté dans le prix affiché, et détaillé ligne par ligne.",
+      "freshTitle": "L'âge de chaque prix",
+      "freshBody": "Un prix vu il y a six heures n'est pas un prix vérifié. Chaque résultat indique quand il a été relevé, et le prix final reste celui que le partenaire affiche au moment de réserver.",
+      "cleanTitle": "Pas de combines risquées",
+      "cleanBody": "Pas de « hidden-city », pas de billets abandonnés en route. Quand un itinéraire repose sur des billets séparés, c'est écrit en clair, avec le risque."
+    },
+    "business": {
+      "eyebrow": "Business",
+      "title": "La business, quand elle devient raisonnable",
+      "body": "Certains jours, sur certaines routes, un siège qui s'allonge coûte moins de deux fois et demie le prix de l'éco. On les cherche pour toi.",
+      "point1": "Comparaison éco, premium et business sur le même itinéraire",
+      "point2": "Cabine mixte : business sur le long-courrier, éco sur le saut de puce",
+      "point3": "Score de confort : lit à plat, accès direct au couloir, wifi",
+      "cta": "Essayer la recherche"
+    },
+    "pricing": {
+      "eyebrow": "Tarifs",
+      "title": "Gratuit pour chercher. Plus si tu voyages souvent.",
+      "intro": "La recherche est gratuite. Les formules payantes ajoutent des vérifications, des alertes et les leviers avancés.",
+      "indicative": "Prix indicatifs, en francs suisses. Les formules payantes ne sont pas encore ouvertes.",
+      "free": "Gratuit",
+      "perMonth": "{price} / mois",
+      "perYear": "ou {price} par an",
+      "trial": "{days} jours d'essai",
+      "soon": "Bientôt",
+      "ctaFree": "Commencer gratuitement",
+      "planFree": "Free",
+      "planFreeTagline": "Pour trouver ton prochain vol",
+      "planPro": "Pro",
+      "planProTagline": "Pour celles et ceux qui partent souvent",
+      "planBusiness": "Business",
+      "planBusinessTagline": "Pour voyager devant sans payer le prix fort",
+      "featVerifs": "{count} vérifications en direct par recherche",
+      "featAlerts": "{count, plural, one {# alerte de prix} other {# alertes de prix}}",
+      "featAlertsDaily": "Alertes quotidiennes",
+      "featAlertsInstant": "Alertes instantanées",
+      "featExploreMonths": "« Surprends-moi » sur {count} mois",
+      "featExploreAll": "« Surprends-moi » sur 12 mois",
+      "featLongStopovers": "Escales longues et voyages-escales",
+      "featSelfTransfer": "Billets séparés, avec le risque affiché",
+      "featErrorFares": "Prix anormalement bas signalés",
+      "featBusinessModule": "Module Business et score de confort",
+      "featMixedCabin": "Cabine mixte",
+      "featExDepartures": "Départs depuis d'autres pays",
+      "featFifthFreedom": "Routes de cinquième liberté",
+      "featSeatsAero": "Disponibilités en miles"
+    },
+    "faq": {
+      "eyebrow": "Questions",
+      "title": "Les questions qu'on nous pose",
+      "items": [
+        {
+          "q": "Est-ce qu'Anywhen vend des billets ?",
+          "a": "Non. Anywhen compare et t'envoie réserver chez la compagnie ou chez une agence partenaire. Le contrat de transport est conclu avec elle, pas avec nous."
+        },
+        {
+          "q": "Les prix affichés sont-ils garantis ?",
+          "a": "Non. Les prix des vols changent sans cesse. Chaque résultat indique quand il a été relevé, et le prix final est celui que le partenaire affiche au moment de payer."
+        },
+        {
+          "q": "D'où part-on ?",
+          "a": "Pour l'instant de Genève et de ses environs : Genève, Lyon, Zurich, Bâle, Milan Malpensa, Turin et Berne. Tu choisis les aéroports que tu acceptes."
+        },
+        {
+          "q": "Pourquoi est-ce parfois beaucoup moins cher ?",
+          "a": "Parce qu'on teste ce que les comparateurs classiques ne testent pas ensemble : d'autres jours, un autre aéroport de départ, une escale plus longue. Chaque économie est expliquée sur la page du voyage."
+        },
+        {
+          "q": "Proposez-vous des billets « hidden-city » ?",
+          "a": "Jamais. Ces pratiques enfreignent les conditions des compagnies et peuvent te coûter ton retour ou tes miles. On ne les affiche pas."
+        },
+        {
+          "q": "Comment Anywhen gagne-t-il de l'argent ?",
+          "a": "Par des commissions d'affiliation quand tu réserves chez un partenaire, sans surcoût pour toi, et par des abonnements. Le classement des résultats ne dépend pas des commissions."
+        }
+      ]
+    },
+    "footer": {
+      "tagline": "Le comparateur de vols pour celles et ceux qui peuvent partir quand ils veulent.",
+      "productTitle": "Produit",
+      "legalTitle": "Légal",
+      "search": "Rechercher un vol",
+      "mentions": "Mentions légales",
+      "privacy": "Confidentialité",
+      "terms": "Conditions d'utilisation",
+      "rights": "© {year} Anywhen"
+    }
+  },
+  "legal": {
+    "banner": "Modèle à faire relire par un juriste avant mise en ligne publique. Les champs marqués [à compléter] ne sont pas encore renseignés.",
+    "updated": "Dernière mise à jour : {date}",
+    "back": "Retour à l'accueil",
+    "navLabel": "Pages légales",
+    "navMentions": "Mentions légales",
+    "navPrivacy": "Confidentialité",
+    "navTerms": "Conditions d'utilisation",
+    "mentions": {
+      "title": "Mentions légales",
+      "metaDescription": "Éditeur, hébergement et informations légales du service Anywhen.",
+      "intro": "Informations sur l'éditeur du service Anywhen et sur son fonctionnement.",
+      "sections": [
+        {
+          "h": "Éditeur du service",
+          "p": [
+            "Raison sociale : [à compléter]",
+            "Forme juridique et numéro d'identification (IDE) : [à compléter]",
+            "Adresse : [à compléter]",
+            "Contact : [à compléter]",
+            "Personne responsable de la publication : [à compléter]"
+          ]
+        },
+        {
+          "h": "Hébergement",
+          "p": [
+            "Application web : Vercel Inc. Base de données et authentification : Supabase Inc., région Union européenne (Francfort).",
+            "Adresses et coordonnées des hébergeurs : [à compléter]"
+          ]
+        },
+        {
+          "h": "Nature du service",
+          "p": [
+            "Anywhen est un comparateur de vols. Anywhen ne vend pas de billets, n'encaisse aucun paiement de voyage et n'est ni une agence de voyages ni un organisateur de voyages à forfait.",
+            "Les réservations se font sur le site de la compagnie ou de l'agence partenaire, qui est seule responsable du contrat de transport, du paiement et du service après-vente."
+          ]
+        },
+        {
+          "h": "Prix et disponibilité",
+          "p": [
+            "Les prix affichés proviennent de fournisseurs de données tiers et sont indicatifs. Ils peuvent avoir changé depuis leur relevé, dont l'heure est indiquée sur chaque résultat.",
+            "Sauf mention contraire, les montants sont en francs suisses (CHF), convertis depuis la devise d'origine à un taux de change de référence. Le prix facturé est celui affiché par le partenaire au moment du paiement."
+          ]
+        },
+        {
+          "h": "Affiliation",
+          "p": [
+            "Certains liens de réservation sont des liens d'affiliation : Anywhen peut recevoir une commission si tu réserves chez un partenaire, sans surcoût pour toi. Le classement des résultats ne dépend pas de ces commissions."
+          ]
+        },
+        {
+          "h": "Propriété intellectuelle",
+          "p": [
+            "Le nom, l'interface et les contenus d'Anywhen sont protégés. Les photographies proviennent d'Unsplash et restent soumises à leur licence. Les marques des compagnies aériennes appartiennent à leurs titulaires."
+          ]
+        },
+        {
+          "h": "Droit applicable",
+          "p": [
+            "Droit applicable et for : [à compléter]"
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "metaDescription": "Quelles données Anywhen traite, pourquoi, et quels sont tes droits (LPD et RGPD).",
+      "intro": "Cette politique explique quelles données personnelles Anywhen traite, dans quel but, et quels sont tes droits. Elle est rédigée en référence à la loi fédérale suisse sur la protection des données (LPD) et, lorsqu'il s'applique, au règlement général européen sur la protection des données (RGPD).",
+      "sections": [
+        {
+          "h": "Responsable du traitement",
+          "p": [
+            "Responsable : [à compléter] (raison sociale et adresse).",
+            "Contact pour les questions de protection des données : [à compléter]",
+            "Représentant dans l'Union européenne, si nécessaire : [à compléter]"
+          ]
+        },
+        {
+          "h": "Données que nous traitons",
+          "p": [
+            "Compte : adresse e-mail, nom affiché, identifiants de connexion gérés par notre prestataire d'authentification. Les mots de passe ne sont jamais stockés en clair.",
+            "Préférences de voyage : aéroports acceptés, bagages, nationalité (pour les indications de visa), programmes de fidélité, langue et devise.",
+            "Utilisation : recherches effectuées, résultats consultés, clics vers les partenaires, alertes et favoris.",
+            "Données techniques : adresse IP, type de navigateur, journaux de sécurité et de limitation de débit.",
+            "Paiement : si tu souscris un abonnement, le paiement est traité par un prestataire de paiement ; Anywhen ne stocke pas les numéros de carte. Prestataire : [à compléter]"
+          ]
+        },
+        {
+          "h": "Pourquoi nous les traitons",
+          "p": [
+            "Fournir le service : compte, recherche, alertes (exécution du contrat).",
+            "Protéger le service contre les abus et assurer sa sécurité (intérêt légitime).",
+            "Mesurer les clics vers les partenaires pour le suivi des commissions d'affiliation (intérêt légitime).",
+            "Respecter nos obligations légales, notamment comptables.",
+            "Nous ne vendons pas tes données et ne faisons pas de profilage publicitaire."
+          ]
+        },
+        {
+          "h": "Cookies",
+          "p": [
+            "Anywhen n'utilise que des cookies strictement nécessaires : session de connexion et préférence de langue. Ils ne servent ni à la publicité ni au suivi entre sites, et ne nécessitent pas de consentement.",
+            "Si des outils de mesure d'audience ou d'autres cookies étaient ajoutés, cette page serait mise à jour et ton consentement demandé lorsque la loi l'exige."
+          ]
+        },
+        {
+          "h": "Destinataires et sous-traitants",
+          "p": [
+            "Hébergement de l'application : Vercel. Base de données et authentification : Supabase (données hébergées dans l'Union européenne).",
+            "Envoi d'e-mails transactionnels : [à compléter]",
+            "Partenaires de réservation : lorsque tu cliques sur un lien de réservation, tu quittes Anywhen. Le partenaire reçoit les paramètres de la recherche (trajet, dates, nombre de voyageurs) et un identifiant d'affiliation, mais pas ton compte Anywhen. Sa propre politique de confidentialité s'applique ensuite."
+          ]
+        },
+        {
+          "h": "Transferts hors de Suisse et de l'UE",
+          "p": [
+            "Certains prestataires peuvent traiter des données aux États-Unis. Dans ce cas, le transfert repose sur des garanties reconnues, telles que les clauses contractuelles types ou un cadre d'adéquation applicable. Détail des garanties par prestataire : [à compléter]"
+          ]
+        },
+        {
+          "h": "Durées de conservation",
+          "p": [
+            "Compte et préférences : tant que le compte existe, puis suppression dans un délai de [à compléter].",
+            "Historique de recherche et journaux techniques : [à compléter].",
+            "Pièces comptables : durée légale applicable."
+          ]
+        },
+        {
+          "h": "Tes droits",
+          "p": [
+            "Tu peux demander l'accès à tes données, leur rectification, leur effacement, leur remise dans un format courant, et t'opposer à certains traitements ou en demander la limitation.",
+            "Tu peux modifier ton profil à tout moment dans l'application. Pour toute autre demande : [à compléter]",
+            "Tu peux aussi t'adresser à l'autorité de surveillance : en Suisse, le Préposé fédéral à la protection des données et à la transparence (PFPDT) ; dans l'Union européenne, l'autorité de protection des données de ton pays de résidence."
+          ]
+        },
+        {
+          "h": "Sécurité",
+          "p": [
+            "Les échanges sont chiffrés (HTTPS). L'accès aux données est limité par des règles appliquées au niveau de la base de données, de sorte que chaque compte n'accède qu'à ses propres données."
+          ]
+        },
+        {
+          "h": "Modifications",
+          "p": [
+            "Cette politique peut évoluer. La date de dernière mise à jour figure en haut de page ; en cas de changement important, les titulaires de compte sont informés."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Conditions d'utilisation",
+      "metaDescription": "Les règles d'utilisation du comparateur de vols Anywhen.",
+      "intro": "En utilisant Anywhen, tu acceptes les conditions ci-dessous.",
+      "sections": [
+        {
+          "h": "Le service",
+          "p": [
+            "Anywhen compare des prix de vols et propose des itinéraires pour les voyageurs flexibles. Anywhen ne vend pas de billets et n'est pas partie au contrat de transport.",
+            "La réservation se fait auprès d'une compagnie ou d'une agence partenaire. Ses conditions, ses tarifs et sa politique d'annulation s'appliquent."
+          ]
+        },
+        {
+          "h": "Prix et informations",
+          "p": [
+            "Les prix, horaires et disponibilités sont fournis par des tiers, à titre indicatif et sans garantie. Vérifie toujours le prix final, les bagages inclus et les conditions tarifaires chez le partenaire avant de payer.",
+            "Le « coût total réel » inclut des estimations (trajets vers l'aéroport, bagages, nuits d'escale) signalées comme telles."
+          ]
+        },
+        {
+          "h": "Billets séparés et correspondances",
+          "p": [
+            "Certains itinéraires combinent des billets achetés séparément. Dans ce cas, une correspondance manquée n'est en principe pas prise en charge par les compagnies. Anywhen le signale sur l'itinéraire, mais la décision et le risque t'appartiennent."
+          ]
+        },
+        {
+          "h": "Visas et formalités",
+          "p": [
+            "Les indications de visa et de transit sont simplifiées et informatives. Il t'appartient de vérifier les formalités d'entrée et de transit auprès des autorités compétentes avant de réserver."
+          ]
+        },
+        {
+          "h": "Compte",
+          "p": [
+            "Tu es responsable de l'exactitude des informations de ton compte et de la confidentialité de tes identifiants. Tu peux supprimer ton compte à tout moment : [à compléter] (procédure)."
+          ]
+        },
+        {
+          "h": "Abonnements",
+          "p": [
+            "La recherche de base est gratuite. Les formules payantes, leurs prix, leur durée, leur renouvellement et les modalités de résiliation et de remboursement sont précisés au moment de la souscription : [à compléter]"
+          ]
+        },
+        {
+          "h": "Usage autorisé",
+          "p": [
+            "Le service est destiné à un usage personnel. Sont interdits : l'extraction automatisée des résultats, la revente des données, le contournement des limites d'utilisation et toute tentative de perturber le service."
+          ]
+        },
+        {
+          "h": "Responsabilité",
+          "p": [
+            "Anywhen met en œuvre des moyens raisonnables pour fournir des informations exactes et à jour, sans pouvoir le garantir. Dans les limites permises par la loi, Anywhen ne répond pas des dommages résultant d'un changement de prix, d'une indisponibilité, d'une erreur d'un fournisseur de données ou des prestations d'un partenaire. Clause de responsabilité à adapter : [à compléter]"
+          ]
+        },
+        {
+          "h": "Modification et fin du service",
+          "p": [
+            "Anywhen peut faire évoluer le service et les présentes conditions. Les changements importants sont annoncés aux titulaires de compte avant leur entrée en vigueur."
+          ]
+        },
+        {
+          "h": "Droit applicable et for",
+          "p": [
+            "Droit applicable et for : [à compléter]. Les droits impératifs des consommateurs de leur pays de résidence restent réservés."
+          ]
+        }
+      ]
+    }
   },
   "auth": {
     "loginTitle": "Bon retour !",
@@ -171,5 +514,161 @@
       "currency": "Devise",
       "signOut": "Se déconnecter"
     }
+  },
+  "search": {
+    "placePlaceholder": "Où veux-tu aller ?",
+    "clear": "Effacer",
+    "noPlace": "Aucun lieu trouvé. Essaie une ville, un aéroport ou un pays.",
+    "whenTitle": "Quand peux-tu partir ?",
+    "whenHint": "Donne une fenêtre large : on teste chaque date de départ.",
+    "tripType": "Type de voyage",
+    "roundTrip": "Aller-retour",
+    "oneWay": "Aller simple",
+    "presets": "Périodes rapides",
+    "presetSoon": "Ce mois-ci",
+    "presetMid": "Dans 1 à 3 mois",
+    "presetLater": "Dans 2 à 5 mois",
+    "departFrom": "Départ dès le",
+    "departTo": "Au plus tard le",
+    "stayMin": "Séjour minimum",
+    "stayMax": "Séjour maximum",
+    "nights": "{count, plural, one {# nuit} other {# nuits}}",
+    "less": "Moins",
+    "more": "Plus",
+    "nearby": "Inclure les aéroports proches",
+    "cabin": "Cabine",
+    "cabinEconomy": "Éco",
+    "cabinBusiness": "Business",
+    "adults": "Voyageurs",
+    "maxStops": "Escales max.",
+    "stopsDirect": "Direct",
+    "stopsOne": "1",
+    "stopsTwo": "2",
+    "checkedBags": "Bagages en soute",
+    "checkedBagsHint": "Par personne, comptés dans le prix",
+    "split": "Tester deux allers simples",
+    "splitHint": "Souvent moins cher qu'un aller-retour",
+    "moreOptions": "Plus d'options",
+    "lessOptions": "Moins d'options",
+    "submit": "Trouver mon vol",
+    "searching": "Recherche en cours…",
+    "anonHint": "Sans compte : {count, plural, one {# recherche} other {# recherches}} par jour.",
+    "errorNoPlace": "Choisis une destination dans la liste.",
+    "errorDates": "Vérifie tes dates : la fin de la fenêtre doit suivre le début.",
+    "errorPast": "La fenêtre de départ ne peut pas commencer dans le passé.",
+    "errorWindow": "La fenêtre de départ est limitée à {days} jours.",
+    "errorAnonLimit": "Tu as atteint la limite de recherches sans compte pour aujourd'hui.",
+    "errorRate": "Trop de recherches d'affilée. Réessaie dans quelques minutes.",
+    "createAccount": "Créer un compte gratuit"
+  },
+  "results": {
+    "back": "Modifier la recherche",
+    "count": "{count, plural, =0 {Aucune option} one {# option} other {# options}} · coût total réel",
+    "criteriaLabel": "Critères de la recherche",
+    "chipStay": "{min}–{max} nuits",
+    "chipTravelers": "{count, plural, one {# voyageur} other {# voyageurs}}",
+    "chipNearby": "Aéroports proches inclus",
+    "demoBanner": "Prix de démonstration : ces tarifs sont simulés tant que le flux de prix réel n'est pas branché. Ne t'y fie pas pour réserver.",
+    "demoBadge": "Prix de démonstration",
+    "sortLabel": "Trier les résultats",
+    "sort": {
+      "recommended": "Recommandé",
+      "price": "Moins cher",
+      "deal": "Deal Score",
+      "duration": "Plus rapide"
+    },
+    "listLabel": "Résultats",
+    "detailLabel": "Détail du voyage sélectionné",
+    "dealScore": "Deal Score",
+    "stopsLabel": "Escales",
+    "airline": "Compagnie",
+    "direct": "Direct",
+    "stops": "{count, plural, one {# escale} other {# escales}}",
+    "totalReal": "coût total réel",
+    "forTravelers": "pour {count, plural, one {# voyageur} other {# voyageurs}}",
+    "savingBadge": "− {amount} vs référence",
+    "fromAirport": "Départ de {city}",
+    "splitBadge": "2 allers simples",
+    "separateTickets": "Billets séparés : correspondance non protégée",
+    "verified": "Prix vérifié",
+    "seen": "Vu {ago}",
+    "emptyTitle": "Rien trouvé sur ces dates",
+    "emptyBody": "Aucun prix en cache ne correspond. Élargis la fenêtre de départ, autorise une escale ou inclus les aéroports proches.",
+    "emptyCta": "Modifier la recherche",
+    "backAirport": "Retour à {city}"
+  },
+  "trip": {
+    "back": "Retour aux résultats",
+    "from": "Au départ de {city} ({iata})",
+    "deal": {
+      "exceptional": "Exceptionnel",
+      "veryGood": "Très bon prix",
+      "good": "Bon prix",
+      "fair": "Prix courant",
+      "unknown": "Pas assez de données"
+    },
+    "durationOut": "Durée du vol",
+    "durationBoth": "aller · retour {back}",
+    "cabinLabel": "Cabine",
+    "cabin": {
+      "economy": "Économie",
+      "premium": "Premium éco",
+      "business": "Business",
+      "first": "Première"
+    },
+    "bagsIncluded": "Inclus",
+    "bagsLabel": "Bagages",
+    "bagsEstimated": "Soute, estimation",
+    "riskLabel": "Risque",
+    "riskLow": "Faible",
+    "riskHigh": "Non protégé",
+    "riskTickets": "{count} billets",
+    "whyTitle": "Pourquoi c'est moins cher",
+    "whyNone": "Aucune astuce ici : c'est le meilleur billet classique sur tes dates.",
+    "leverNearbyOut": "Départ de {city} ({iata})",
+    "leverNearbyBack": "Retour à {city} ({iata})",
+    "leverNearbyNote": "{duration} en {mode} depuis {home}, compris dans le total",
+    "leverSplit": "Deux allers simples sur deux compagnies",
+    "leverSplitSame": "Deux allers simples séparés",
+    "leverSplitNote": "Deux billets indépendants : modifier l'un ne touche pas l'autre",
+    "leverFlex": "Dates flexibles",
+    "leverFlexNoteRt": "Départ le {depart}, retour le {back}",
+    "leverFlexNoteOw": "Départ le {depart}",
+    "mode": {
+      "train": "train",
+      "bus": "bus",
+      "car": "voiture",
+      "shuttle": "navette"
+    },
+    "estimated": "(prix estimé)",
+    "referenceQuote": "Référence : meilleur billet classique depuis {city} ({iata}) aux mêmes dates, {amount}.",
+    "referenceHistory": "Référence : prix médian habituel depuis {city} ({iata}), {amount}.",
+    "costTitle": "Coût total réel",
+    "costTickets": "Billets",
+    "costBags": "Bagages",
+    "costGround": "Trajets jusqu'à l'aéroport",
+    "costNights": "Nuits imposées",
+    "costTotal": "Total",
+    "costNote": "Le total additionne tout ce que tu paieras vraiment, pas seulement le billet.",
+    "timelineTitle": "Ton voyage",
+    "nights": "{count, plural, one {# nuit} other {# nuits}}",
+    "officialStopover": "Escale offerte par la compagnie",
+    "historyTitle": "Prix habituels sur cette route",
+    "historyHintOw": "Prix médian d'un aller {route}, par mois de départ.",
+    "historyHintRt": "Prix médian d'un aller-retour {route}, par mois de départ.",
+    "historyAria": "Prix médian par mois de départ",
+    "historyBand": "Fourchette habituelle",
+    "historyMedian": "Médiane",
+    "historyMonth": "Mois",
+    "historyPrice": "Prix",
+    "separateWarning": "Si le premier vol a du retard, le second n'est pas remboursé. Marge prévue : {margin}. Pense à une assurance correspondance.",
+    "bookTitle": "Réserver",
+    "bookSeparate": "Ce voyage se réserve en {count} billets séparés.",
+    "ticketN": "Billet {n}",
+    "bookAt": "Réserver chez {partner}",
+    "bookError": "Lien indisponible pour l'instant. Réessaie dans un instant.",
+    "commission": "Anywhen peut toucher une commission, sans surcoût pour toi.",
+    "cacheNote": "Prix issu du cache : il peut avoir changé. Le prix final est celui affiché par le partenaire.",
+    "demoNote": "Prix de démonstration : le prix affiché par le partenaire sera différent."
   }
 }

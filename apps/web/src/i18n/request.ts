@@ -10,7 +10,11 @@ export default getRequestConfig(async () => {
   const locale: Locale = LOCALES.includes(cookie as Locale) ? (cookie as Locale) : DEFAULT_LOCALE;
   return {
     locale,
-    messages: (await import(`./${locale}.json`)).default,
+    messages: {
+      ...(await import(`./${locale}.json`)).default,
+      // Noms de villes localisés (les noms du référentiel aéroports sont bruts et en anglais).
+      cities: (await import(`./cities.${locale}.json`)).default,
+    },
     timeZone: "Europe/Zurich",
     // Formats suisses (SPEC §12.2) : 1 234,50 CHF ; « 14 mars 2027 ».
     formats: {
