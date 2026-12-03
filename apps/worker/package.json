@@ -1,0 +1,10 @@
+{
+  "name": "@anywhen/worker",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "dev": "tsx watch --env-file-if-exists=../../.env src/index.ts", "start": "tsx --env-file-if-exists=../../.env src/index.ts", "test": "vitest run --passWithNoTests", "typecheck": "tsc --noEmit" },
+  "dependencies": { "pg": "^8.23.1", "pg-boss": "^12.40.1", "pino": "^10.0.0", "fast-xml-parser": "^5.3.0", "zod": "^4.6.7", "@anywhen/config": "workspace:*", "@anywhen/db": "workspace:*", "@anywhen/providers": "workspace:*", "@anywhen/engine": "workspace:*" },
+  "devDependencies": { "@types/pg": "^8.15.0", "tsx": "^4.23.15", "typescript": "~5.9.0", "vitest": "^5.1.2", "@types/node": "^22.0.0" }
+}

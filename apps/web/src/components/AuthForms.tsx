@@ -268,7 +268,7 @@ export function SignupForm() {
     const { data, error: err } = await createSupabaseBrowser().auth.signUp({
       email,
       password,
-      options: { data: { display_name: name.trim() }, emailRedirectTo: callbackUrl("/bienvenue") },
+      options: { data: { full_name: name.trim() }, emailRedirectTo: callbackUrl("/bienvenue") },
     });
     if (err) {
       setPending(null);

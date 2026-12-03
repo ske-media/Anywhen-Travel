@@ -105,20 +105,19 @@ export function Onboarding({
   async function finish() {
     setSaving(true);
     setError(null);
-    const { error: err } = await createSupabaseBrowser()
+    const { data, error: updateError } = await createSupabaseBrowser()
       .from("profiles")
-      .upsert(
-        {
-          user_id: userId,
-          max_ground_min: maxGround,
-          ground_modes: modes,
-          bags,
-          nationalities,
-          loyalty,
-          prefs: { ...profile.prefs, onboarded: true },
-        },
-        { onConflict: "user_id" },
-      );
+      .update({
+        max_ground_min: maxGround,
+        ground_modes: modes,
+        bags,
+        nationalities,
+        loyalty,
+        prefs: { ...profile.prefs, onboarded: true },
+      })
+      .eq("user_id", userId)
+      .select("user_id");
+    const err = updateError ?? (data?.length ? null : new Error("profile row missing"));
     if (err) {
       setSaving(false);
       setError(tc("errorGeneric"));

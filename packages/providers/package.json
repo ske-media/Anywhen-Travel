@@ -1,0 +1,10 @@
+{
+  "name": "@anywhen/providers",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "test": "vitest run --passWithNoTests", "typecheck": "tsc --noEmit" },
+  "dependencies": { "@anywhen/config": "workspace:*", "@anywhen/contracts": "workspace:*", "zod": "^4.6.7" },
+  "devDependencies": { "msw": "^2.12.0", "typescript": "~5.9.0", "vitest": "^5.1.2", "@types/node": "^22.0.0" }
+}

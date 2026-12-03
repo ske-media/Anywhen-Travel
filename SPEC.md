@@ -1234,6 +1234,20 @@ Top 400 villes (par volume de recherche Travelpayouts depuis la Suisse et la Fra
 | 2026-12-03 | seats.aero via OAuth de l'utilisateur | Conditions d'usage non commercial de la clé Pro |
 | 2026-12-03 | Nom retenu : Anywhen (remplace Voltige), cible nomades digitaux | Choix de Steven ; nom international, dit la promesse des dates libres |
 | 2026-12-03 | Affiliation avant réservation directe | Pas de contrainte de ratio recherches/commande, pas de statut d'agence |
+| 2026-12-03 | Projet Supabase existant « Anywhen Travel » (Francfort, Postgres 17) réutilisé au lieu d'en créer un | Il existait déjà, vide, dans l'organisation Anywhen |
+| 2026-12-03 | Pas de Supabase local dans l'environnement de développement cloud ; migrations et seed testés sur un Postgres 16 nu avec un stub du schéma `auth` (`packages/db/scripts/local-auth-stub.sql`) | Les images Docker de Supabase ne sont pas téléchargeables depuis cet environnement |
+| 2026-12-03 | Types de la base générés par `packages/db/scripts/gen-types.ts` (même format que `supabase gen types`) | La CLI Supabase a besoin de Docker |
+| 2026-12-03 | TypeScript 5.9 (et non 7), Next.js 16, Zod 4, pg-boss 12 | Versions stables compatibles avec l'outillage (typescript-eslint) à cette date |
+| 2026-12-03 | `profiles.max_ground_min` par défaut à 300 (le SQL du §6.3 dit 240) | Le §20.2 demande 300 min pour inclure Milan-Malpensa |
+| 2026-12-03 | Droits par colonne sur `profiles` : l'utilisateur ne peut pas modifier `plan` ni `stripe_customer_id` ; les jetons de `connected_accounts` ne sont pas lisibles côté client | RLS ne filtre pas les colonnes ; les droits de plan se contrôlent côté serveur (§13.2) |
+| 2026-12-03 | Tables ajoutées : `fx_rates`, `baggage_fees`, `smart_hubs` ; index unique d'idempotence sur `fare_quotes` | Citées aux §7.2, §9.6, §9.4 et §8 sans définition SQL au §6 |
+| 2026-12-03 | `searches.user_id` en `on delete cascade` | Suppression de compte (§15.2) |
+| 2026-12-03 | Seed destinations : 163 villes choisies à la main, coûts de séjour estimés et non sourcés. À compléter à 400 en phase 1 avec les volumes Travelpayouts | Pas d'accès à Travelpayouts en phase 0 ; ne pas présenter une estimation comme un fait |
+| 2026-12-03 | Seed aéroports : fuseau dérivé des coordonnées (tz-lookup) ; code ville = métropoles connues, sinon code de l'aéroport ; région dérivée du pays | OurAirports ne fournit ni fuseau ni code ville ; `cities.json` de Travelpayouts affinera en phase 1 |
+| 2026-12-03 | Trajets sol du cluster : durées approximatives du §20.3, prix laissés vides (estimation au km) | Aucun prix vérifié disponible |
+| 2026-12-03 | Fixtures de la phase 0 synthétiques (générées, dates relatives), pas des réponses d'API enregistrées | Aucune clé fournisseur ; les réponses réelles seront enregistrées avec les adaptateurs (phases 1 et 2) |
+| 2026-12-03 | `stopover_rules` et `fifth_freedom_routes` laissées vides ; flags L08 et L11 coupés | §20.4 : pas de règle sans source vérifiée |
+| 2026-12-03 | Job pg-boss : file `exclusive` plutôt que `singletonKey` | Même effet (pas de doublon en file) avec l'API pg-boss 12 |
 
 ---
 
