@@ -1,0 +1,11 @@
+{
+  "name": "@anywhen/ui",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts", "./tokens.css": "./src/tokens.css" },
+  "scripts": { "test": "vitest run --passWithNoTests", "typecheck": "tsc --noEmit" },
+  "dependencies": { "lucide-react": "^1.86.0", "radix-ui": "^1.8.1", "motion": "^14.14.0", "clsx": "^2.1.1" },
+  "peerDependencies": { "react": "^19.0.0", "react-dom": "^19.0.0" },
+  "devDependencies": { "typescript": "~5.9.0", "vitest": "^5.1.2", "@types/react": "^19.0.0", "@types/react-dom": "^19.0.0", "react": "^19.3.1", "react-dom": "^19.3.1" }
+}

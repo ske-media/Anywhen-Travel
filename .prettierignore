@@ -1,0 +1,6 @@
+pnpm-lock.yaml
+.next
+dist
+SPEC.md
+design
+packages/db/src/database.types.ts

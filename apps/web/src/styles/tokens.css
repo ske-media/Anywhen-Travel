@@ -1,0 +1,53 @@
+/* Anywhen — tokens « Mousse & Néon » (design/DESIGN.md §2). Nuit = défaut. */
+:root {
+  --bg: #0a0c08;
+  --bg-elevated: #12150f;
+  --bg-sunken: #050604;
+  --glow-olive: #2c3a10;
+  --moss-900: #1e2a14;
+  --moss-700: #3e5a24;
+  --moss-500: #5f8a34;
+
+  --lime-400: #c8f560;
+  --lime-300: #e4f95a;
+  --lime-glow: rgba(200, 245, 96, 0.35);
+
+  --pass-lime: #ddf26b;
+  --pass-violet: #5b5be6;
+  --pass-pink: #f25ca8;
+  --pass-sky: #7cc8f2;
+  --pass-sand: #f2d39b;
+
+  --text: #f4f6ef;
+  --text-muted: #a3a89a;
+  --text-faint: #6b7063;
+  --text-on-lime: #0a0c08;
+  --ink: #0e110b;
+
+  --glass-dark: rgba(18, 21, 15, 0.55);
+  --glass-light: rgba(240, 243, 236, 0.62);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-blur: 24px;
+
+  --good: #8be36b;
+  --warning: #f2b84b;
+  --danger: #f26b5b;
+  --info: #7cc8f2;
+
+  --line: rgba(255, 255, 255, 0.08);
+  --grid: rgba(200, 245, 96, 0.06);
+
+  --ease-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: #f3f5f0;
+  --bg-elevated: #ffffff;
+  --text: #0e110b;
+  --text-muted: #5e6457;
+  --text-faint: #9aa092;
+  --line: rgba(0, 0, 0, 0.08);
+  --glass-dark: rgba(255, 255, 255, 0.6);
+  color-scheme: light;
+}

@@ -1,0 +1,205 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@source "../../../../packages/ui/src";
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-bg-sunken: var(--bg-sunken);
+  --color-moss-900: var(--moss-900);
+  --color-moss-700: var(--moss-700);
+  --color-moss-500: var(--moss-500);
+  --color-lime-400: var(--lime-400);
+  --color-lime-300: var(--lime-300);
+  --color-pass-lime: var(--pass-lime);
+  --color-pass-violet: var(--pass-violet);
+  --color-pass-pink: var(--pass-pink);
+  --color-pass-sky: var(--pass-sky);
+  --color-pass-sand: var(--pass-sand);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-text-faint: var(--text-faint);
+  --color-on-lime: var(--text-on-lime);
+  --color-ink: var(--ink);
+  --color-glass-dark: var(--glass-dark);
+  --color-glass-light: var(--glass-light);
+  --color-glass-border: var(--glass-border);
+  --color-good: var(--good);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-info: var(--info);
+  --color-line: var(--line);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+
+  --font-display: var(--font-satoshi), "Inter Tight", system-ui, sans-serif;
+  --font-ui: var(--font-inter), "Inter Tight", system-ui, sans-serif;
+
+  --ease-out-soft: var(--ease-soft);
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-ui);
+    font-size: 15px;
+    line-height: 22px;
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+  button {
+    cursor: pointer;
+  }
+  /* Focus visible : anneau 2 px citron + 2 px de décalage (DESIGN.md §5). */
+  :focus-visible {
+    outline: 2px solid var(--lime-400);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--lime-400);
+    color: var(--text-on-lime);
+  }
+}
+
+/* ---------- Fonds (DESIGN.md §2.4) ---------- */
+.aw-bg-night {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 50% 18%, var(--glow-olive), transparent 58%),
+    radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    12px 12px;
+  background-repeat: no-repeat, repeat;
+}
+.aw-bg-grid {
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(to top, rgba(200, 245, 96, 0.28), transparent 46%),
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    32px 32px,
+    32px 32px;
+}
+.aw-photo {
+  position: relative;
+  isolation: isolate;
+  background-size: cover;
+  background-position: center;
+}
+.aw-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to bottom, rgba(10, 12, 8, 0.15), transparent 30%, var(--bg) 92%);
+  pointer-events: none;
+}
+
+/* ---------- Carte d'embarquement ---------- */
+.aw-pass {
+  --notch-y: 114px;
+  --notch-r: 13px;
+}
+.aw-pass-notched {
+  -webkit-mask:
+    radial-gradient(circle var(--notch-r) at 0 var(--notch-y), transparent 97%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--notch-r) at 100% var(--notch-y), transparent 97%, #000) right / 51% 100% no-repeat;
+  mask:
+    radial-gradient(circle var(--notch-r) at 0 var(--notch-y), transparent 97%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--notch-r) at 100% var(--notch-y), transparent 97%, #000) right / 51% 100% no-repeat;
+}
+.aw-pass-stack > * + * {
+  margin-top: -30px;
+}
+.aw-pass-stack > * {
+  position: relative;
+  padding-bottom: 46px;
+  box-shadow: 0 -10px 24px rgba(0, 0, 0, 0.18);
+}
+.aw-pass-stack > :last-child {
+  padding-bottom: 20px;
+}
+
+/* ---------- Orbe (réf. 03) ---------- */
+.aw-orb-core {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 35% 30%, rgba(228, 249, 90, 0.5), transparent 42%),
+    radial-gradient(circle at 60% 70%, #1b2409, #0b0f05 70%);
+  box-shadow:
+    inset 0 0 0 2px rgba(200, 245, 96, 0.75),
+    inset 0 0 22px rgba(200, 245, 96, 0.45),
+    0 0 46px rgba(200, 245, 96, 0.28);
+}
+.aw-orb-ring {
+  position: absolute;
+  inset: -28%;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* ---------- Mouvement (DESIGN.md §2.5) ---------- */
+.aw-spinner {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  animation: aw-spin 0.7s linear infinite;
+}
+.aw-skeleton {
+  animation: aw-pulse 1.4s ease-in-out infinite;
+}
+.aw-cascade > * {
+  animation: aw-deal 420ms var(--ease-soft) both;
+}
+.aw-cascade > :nth-child(2) { animation-delay: 40ms; }
+.aw-cascade > :nth-child(3) { animation-delay: 80ms; }
+.aw-cascade > :nth-child(4) { animation-delay: 120ms; }
+.aw-cascade > :nth-child(5) { animation-delay: 160ms; }
+.aw-cascade > :nth-child(n + 6) { animation-delay: 200ms; }
+
+@keyframes aw-spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes aw-pulse {
+  50% { opacity: 0.45; }
+}
+@keyframes aw-deal {
+  from { opacity: 0; transform: translateY(14px) rotate(-1deg); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes aw-fade {
+  from { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .aw-cascade > *,
+  .aw-skeleton {
+    animation: aw-fade 240ms both;
+    animation-delay: 0ms !important;
+  }
+  .aw-spinner {
+    animation-duration: 1.6s;
+  }
+}
