@@ -67,6 +67,10 @@ export const ENGINE = {
   priceChangedThreshold: 0.1,
   streamMaxSeconds: 25,
   targetKnownSearchMs: 400,
+  /** α de §9.9 : poids de la durée dans la priorité de la file (centimes par minute). */
+  durationWeightCentsPerMin: 1,
+  /** §9.10 : part du Deal Score pondéré dans la pertinence ; le reste va au rang de prix. */
+  rankDealWeight: 0.6,
 } as const;
 
 /** §9.12 Business */
@@ -106,6 +110,21 @@ export const INGESTION = {
   topDestinations: 400,
   monthsAhead: 12,
   pruneAfterDays: 30,
+  /** Cabines ingérées chaque nuit (§8). */
+  cabins: ["economy", "business"],
+  /** Marché Travelpayouts interrogé (§7.3). */
+  market: "ch",
+  /**
+   * Débit Travelpayouts. La limite officielle n'a pas pu être relue (SPEC.md §21) :
+   * 2 requêtes/s (120/min) reste sous toutes les valeurs citées (300 à 600/min).
+   */
+  travelpayoutsRatePerSec: 2,
+  travelpayoutsBurst: 4,
+  /** `ingest-demand` : fenêtre d'observation et nombre de routes rafraîchies par passage. */
+  demandWindowDays: 7,
+  demandTopRoutes: 40,
+  /** Durée maximale d'un passage d'ingestion nocturne (01:00 → 05:00). */
+  nightlyMaxMinutes: 240,
   partitionThresholdRows: 50_000_000,
 } as const;
 

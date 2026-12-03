@@ -13,6 +13,8 @@ export const flightLegSchema = z.object({
   flightNo: z.string().optional(),
   cabin: cabinSchema,
   aircraft: z.string().optional(),
+  /** Escales de ce vol quand la quote ne détaille pas les segments (un seul leg, « 1 escale »). */
+  stops: z.number().int().min(0).optional(),
 });
 export const groundLegSchema = z.object({
   kind: z.literal("ground"),
@@ -71,6 +73,18 @@ export const leverAppliedSchema = z.object({
   id: leverIdSchema,
   savingCents: cents,
   detail: z.string().optional(),
+  /** Détail structuré pour l'interface (codes aéroport, minutes de trajet sol…). */
+  data: z.record(z.string(), z.union([z.string(), z.number(), z.boolean(), z.null()])).optional(),
+});
+
+/** Référence §9.8 de cet itinéraire : meilleur billet sans levier depuis l'aéroport principal, mêmes dates ± 3 jours. */
+export const itineraryReferenceSchema = z.object({
+  totalCents: cents,
+  origin: iata,
+  destination: iata,
+  basis: z.enum(["quote", "history"]),
+  departDate: z.string().optional(),
+  returnDate: z.string().nullable().optional(),
 });
 
 export const itinerarySchema = z.object({
@@ -105,6 +119,7 @@ export const itinerarySchema = z.object({
   }),
   visas: z.array(z.object({ country, status: z.enum(["ok", "check", "required"]) })),
   explanation: z.array(z.string()),
+  reference: itineraryReferenceSchema.optional(),
 });
 export type Itinerary = z.infer<typeof itinerarySchema>;
 
